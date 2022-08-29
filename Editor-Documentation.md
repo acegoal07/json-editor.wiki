@@ -41,10 +41,31 @@ file.set("example", "data");
 * `delete` - Deletes the current file your editing
 
 # Function breakdowns
+These are breakdowns of the functions within the editor and how to use them
+
+***
 ## `save(callback)`
 **Parameters**
 * `callback` - An optional callback function which will turn the function into an asynchronous one
 
 **Returns**
 * Returns an instance of the `JsonEditor`
+
+***
+## `write(content, callback)`
+**Parameters**
+* `content` - The data you would like to write to the json file
+* `callback` - An optional callback function which will turn the function into an asynchronous one
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `get(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
 
