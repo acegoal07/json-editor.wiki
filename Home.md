@@ -17,11 +17,55 @@ npm i @acegoal07@json-editor
 * `readFile` - Returns the data from the specified file
 * `readAllFiles` - Retunes a map filed with all the data from the files
 
-## Creating editor
+## Example
 ```js
-// Reference package
 const json = require("@acegoal07/json-editor");
 
-// Starting editor instance
-const file = json.editFile("example.json");
+json.createFile("display.json");
+// Create a new json file
+
+let file = json.editFile("display.json", {autosave: true});
+// file content = {}
+
+file.set("Hello", "world!");
+file.set("toggle", true);
+file.set("data", []);
+// {
+//   "Hello": "world!",
+//   "toggle": true,
+//   "data": []
+// }
+
+console.log(file.get("Hello"))
+// log => world!
+
+file.push("data", "test");
+file.push("data", "test2")
+file.unshift("data", "test3");
+file.set("items", {"world": "world!"});
+file.unset("Hello");
+// {
+//   "data": [
+//       "test3",
+//       "test",
+//       "test2"
+//   ],
+//   "items": {
+//       "world": "world!"
+//   }
+// }
+
+file.emptyArray("data");
+file.emptyObject("items");
+// {"data": [], "items": {}}
+
+file.empty()
+// {}
+
+json.copyFile("display.json", "json/display.json");
+json.deleteFile("display.json");
+// Deletes the specified json file
+
+json.renameFile("json/display.json", "show.json");
+// Changes the name of the specified file
 ```
