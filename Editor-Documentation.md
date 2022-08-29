@@ -15,4 +15,36 @@ This is page breaks down the file editor function and how to use all its functio
 ```js
 // Starting editor instance
 const file = json.editFile("example.json", {autosave: true});
+
+file.set("example", "data");
 ```
+
+# editFile functions 
+* `save` - Saves the file and any changes
+* `write` - Write the JSON file
+* `get` - Get a value in a specific path or the whole json document
+* `empty` - Empty the JSON file content
+* `emptyArray` - Removes all the items from an array
+* `emptyObject` - Removes all the items from a object
+* `read` - Read the JSON file
+* `toObject` - Returns the data from the json file as a object
+* `toString` - Returns the data from the json as a string
+* `arrayToString` - Returns a string of data from an array
+* `set` - Set a value in a specific path
+* `unset` - Remove a path from a JSON object
+* `unshift` - Pushes the data to the top of the specified array
+* `push` - Pushes the data to the bottom of the specified array
+* `popFirst` - Remove the first item from an array
+* `popTo` - Removes a specific item from an array
+* `popLast` - Remove the last item from an array
+* `getKeys` - Gets the keys of the object 
+* `delete` - Deletes the current file your editing
+
+# Function breakdowns
+## `save(callback)`
+**Parameters**
+* `callback` - An optional callback function which will turn the function into an asynchronous one
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
