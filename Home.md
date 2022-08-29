@@ -1,12 +1,11 @@
-# json-editor Documentation 
 This is wiki contains a breakdown of the package and how to use each function
 
-## Installation
+# Installation
 ```sh
 npm i @acegoal07@json-editor
 ```
 
-## Available tools
+# Available tools
 * `editFile` - Creates an editor instance for the specified file
 * `createFile` - Creates a json file
 * `createFileEditor` - Creates a new file and passes it with the editor attached already
@@ -17,7 +16,7 @@ npm i @acegoal07@json-editor
 * `readFile` - Returns the data from the specified file
 * `readAllFiles` - Retunes a map filed with all the data from the files
 
-## Example
+# Example
 ```js
 const json = require("@acegoal07/json-editor");
 
