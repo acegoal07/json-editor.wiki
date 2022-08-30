@@ -105,3 +105,84 @@ These are breakdowns of the functions within the editor and how to use them
 ## `toObject()`
 **Returns**
 * Returns the data from the json file as a object
+
+***
+## `toString(keepLayout)`
+**Parameters**
+* `keepLayout` - An option to keep the layout of the json file (default: false)
+
+**Returns**
+* Returns the data from the json as a string
+
+***
+## `arrayToString({path, joiner})`
+**Parameters**
+* `path` - The object path
+* `joiner` - The character to join the data with
+
+**Returns**
+* Returns a string of data from the array
+
+***
+## `set(path, value, options)`
+**Parameters**
+* `path` - The object path
+* `joiner` - The character to join the data with
+* `options` - The options for set-value (applied only when {ignore_dots} file option is false)
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `unshift(path, value)`
+**Parameters**
+* `path` - The object path
+* `value` - The data you want to put into the array
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `push(path, value)`
+**Parameters**
+* `path` - The object path
+* `value` - The data you want to put into the array
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `popFirst(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `popTo(path, position)`
+**Parameters**
+* `path` - The object path
+* `position` - The position of the item in the array you want to remove
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `popLast(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `getKeys(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+Returns an array with all the keys in
+
+***
+## `delete()`
