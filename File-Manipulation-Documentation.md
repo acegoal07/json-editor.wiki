@@ -45,3 +45,26 @@ This is a breakdown of the functions
 **Parameters**
 * `oldPath` - The path to the JSON file
 * `newPath` - The path to the location you want to move the file
+
+
+***
+## `renameFile(path, newName)`
+**Parameters**
+* `path` - The path to the JSON file
+* `newName` - The new name that will be set for the file
+
+***
+## `readFile(path)`
+**Parameters**
+* `path` - The path to the JSON file
+
+**Returns**
+* Returns the data from the specified file
+
+***
+## `readAllFile(path)`
+**Parameters**
+* `path` - The path to the folder containing the files
+
+**Returns**
+* Retunes a map filed with all the data from the files in the folder
