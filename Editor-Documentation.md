@@ -14,7 +14,7 @@ This is page breaks down the file editor function and how to use all its functio
 # Example
 ```js
 // Starting editor instance
-const file = json.editFile("example.json", {autosave: true});
+const file = json.editFile("example.json", {autosave: true}); 
 
 file.set("example", "data");
 ```
@@ -68,4 +68,40 @@ These are breakdowns of the functions within the editor and how to use them
 **Returns**
 * Returns an instance of the `JsonEditor`
 
+***
+## `empty(callback)`
+**Parameters**
+* `callback` - An optional callback function which will turn the function into an asynchronous one
 
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `emptyArray(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `emptyObject(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `read(callback)`
+**Parameters**
+* `callback` - An optional callback function which will turn the function into an asynchronous one
+
+**Returns**
+* Returns the data from the json file
+
+
+***
+## `toObject()`
+**Returns**
+* Returns the data from the json file as a object
