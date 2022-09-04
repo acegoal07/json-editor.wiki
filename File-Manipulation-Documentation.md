@@ -20,16 +20,6 @@ This is a breakdown of the functions
 * `data` - The data you would like to populate the file with
 
 ***
-## `createFileEditor(path, {data, editorOptions})`
-**Parameters**
-* `path` - The path to the file location
-* `data` - The data you would like to populate the file with
-* `editorOptions` - An object of the settings used by the editor
-
-**Returns**
-* Returns an instance of the `JsonEditor`
-
-***
 ## `deleteFile(path)`
 **Parameters**
 * `path` - The path to the file location
