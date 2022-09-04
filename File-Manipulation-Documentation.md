@@ -2,7 +2,6 @@ This page contains a breakdown of the file manipulation tools and how to use the
 
 # Tools
 * `createFile` - Creates a json file
-* `createFileEditor` - Creates a new file and passes it with the editor attached already
 * `deleteFile` - Deletes the specified json file
 * `copyFile` - Duplicates the file you specify
 * `moveFile` - Moves the file from the old location to the new location
