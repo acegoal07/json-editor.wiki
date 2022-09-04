@@ -44,6 +44,9 @@ json.deleteFile("file.json");
 * `copyPath` - The path to the location you want the new file saved
 
 **Example**
+```js
+json.copyFile("file.json", "archive/copy-file.json");
+```
 
 ***
 ## `moveFile(oldPath, newPath)`
@@ -52,12 +55,20 @@ json.deleteFile("file.json");
 * `newPath` - The path to the location you want to move the file
 
 **Example**
+```js
+json.moveFile("file.json", "archive/file.json");
+```
 
 ***
 ## `renameFile(path, newName)`
 **Parameters**
 * `path` - The path to the JSON file
 * `newName` - The new name that will be set for the file
+
+**Example**
+```js
+json.renameFile("file.json", "old-file.json");
+```
 
 ***
 ## `readFile(path)`
@@ -67,6 +78,11 @@ json.deleteFile("file.json");
 **Returns**
 * Returns the data from the specified file
 
+**Example**
+```js
+json.readFile("file.json");
+```
+
 ***
 ## `readAllFile(path)`
 **Parameters**
@@ -74,3 +90,8 @@ json.deleteFile("file.json");
 
 **Returns**
 * Retunes a map filed with all the data from the files in the folder
+
+**Example**
+```js
+json.readAllFiles("files");
+```
