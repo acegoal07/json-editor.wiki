@@ -18,10 +18,24 @@ This is a breakdown of the functions
 * `path` - The path to the file location
 * `data` - The data you would like to populate the file with
 
+**Example**
+```js
+json.createFile("file.json", 
+   `{
+      "Hello": "World!"
+    }`
+);
+```
+
 ***
 ## `deleteFile(path)`
 **Parameters**
 * `path` - The path to the file location
+
+**Example**
+```js
+json.deleteFile("file.json");
+```
 
 ***
 ## `copyFile(path, copyPath)`
@@ -29,12 +43,15 @@ This is a breakdown of the functions
 * `path` - The path to the file location
 * `copyPath` - The path to the location you want the new file saved
 
+**Example**
+
 ***
 ## `moveFile(oldPath, newPath)`
 **Parameters**
 * `oldPath` - The path to the JSON file
 * `newPath` - The path to the location you want to move the file
 
+**Example**
 
 ***
 ## `renameFile(path, newName)`
