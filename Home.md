@@ -8,7 +8,6 @@ npm i @acegoal07@json-editor
 # Available tools
 * `editFile` - Creates an editor instance for the specified file
 * `createFile` - Creates a json file
-* `createFileEditor` - Creates a new file and passes it with the editor attached already
 * `deleteFile` - Deletes the specified json file
 * `copyFile` - Duplicates the file you specify
 * `moveFile` - Moves the file from the old location to the new location
