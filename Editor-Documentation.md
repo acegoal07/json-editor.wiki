@@ -69,9 +69,10 @@ file.save() // This is only needed if you are not using autosave
 **Example**
 ```js
 file.write(
-   "{
+   `{
         "Hello": "World!"
-    }"
+    }`
+)
 ```
 
 ***
