@@ -83,6 +83,11 @@ file.write(
 **Returns**
 * Returns an instance of the `JsonEditor`
 
+**Example**
+```js
+file.get("Hello")
+```
+
 ***
 ## `empty(callback)`
 **Parameters**
@@ -91,6 +96,11 @@ file.write(
 **Returns**
 * Returns an instance of the `JsonEditor`
 
+**Example**
+```js
+file.empty()
+```
+
 ***
 ## `emptyArray(path)`
 **Parameters**
@@ -98,6 +108,15 @@ file.write(
 
 **Returns**
 * Returns an instance of the `JsonEditor`
+
+**Example**
+```js
+// Empty Array json file
+file.emptyArray()
+
+// Empty array from an object path
+file.emptyArray("HelloArray")
+```
 
 ***
 ## `emptyObject(path)`
