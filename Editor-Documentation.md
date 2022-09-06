@@ -52,6 +52,11 @@ These are breakdowns of the functions within the editor and how to use them
 **Returns**
 * Returns an instance of the `JsonEditor`
 
+**Example**
+```js
+file.save() // This is only needed if you are not using autosave
+```
+
 ***
 ## `write(content, callback)`
 **Parameters**
@@ -60,6 +65,14 @@ These are breakdowns of the functions within the editor and how to use them
 
 **Returns**
 * Returns an instance of the `JsonEditor`
+
+**Example**
+```js
+file.write(
+   "{
+        "Hello": "World!"
+    }"
+```
 
 ***
 ## `get(path)`
