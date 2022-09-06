@@ -87,11 +87,16 @@ json.readFile("file.json");
 ## `readAllFile(path)`
 **Parameters**
 * `path` - The path to the folder containing the files
+* `format` - Allows you to switch how the data is returned (default: `Map`) 
 
 **Returns**
-* Retunes a map filed with all the data from the files in the folder
+* Returnes the data from all the json files in a folder either as a map or array
 
 **Example**
 ```js
+// Map return example
 json.readAllFiles("files");
+
+// Array return example
+json.readAllFiles("files", "Array")
 ```
