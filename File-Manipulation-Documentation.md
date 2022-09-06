@@ -84,7 +84,7 @@ json.readFile("file.json");
 ```
 
 ***
-## `readAllFile(path)`
+## `readAllFile(path, format)`
 **Parameters**
 * `path` - The path to the folder containing the files
 * `format` - Allows you to switch how the data is returned (default: `Map`) 
