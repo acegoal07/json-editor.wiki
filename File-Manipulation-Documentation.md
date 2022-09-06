@@ -7,7 +7,7 @@ This page contains a breakdown of the file manipulation tools and how to use the
 * `moveFile` - Moves the file from the old location to the new location
 * `renameFile` - Renames the specified file to the new provided name
 * `readFile` - Returns the data from the specified file
-* `readAllFiles` - Retunes a map filed with all the data from the files
+* `readAllFiles` - Returnes the data from all the json files in a folder either as a map or array
 
 # Breakdown
 This is a breakdown of the functions
