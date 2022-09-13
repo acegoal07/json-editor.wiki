@@ -33,6 +33,7 @@ file.set("example", "data");
 * `arrayToString` - Returns a string of data from an array
 * `set` - Set a value in a specific path
 * `unset` - Remove a path from a JSON object
+* `trigger` - Switches a boolean data type between true and false
 * `unshift` - Pushes the data to the top of the specified array
 * `push` - Pushes the data to the bottom of the specified array
 * `popFirst` - Remove the first item from an array
@@ -161,8 +162,24 @@ file.emptyArray("HelloArray")
 ## `set(path, value, options)`
 **Parameters**
 * `path` - The object path
-* `joiner` - The character to join the data with
+* `value` - The value
 * `options` - The options for set-value (applied only when {ignore_dots} file option is false)
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `unset(path)`
+**Parameters**
+* `path` - The object path
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `trigger(path)`
+**Parameters**
+* `path` - The object path
 
 **Returns**
 * Returns an instance of the `JsonEditor`
