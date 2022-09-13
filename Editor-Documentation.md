@@ -41,6 +41,8 @@ file.set("example", "data");
 * `popLast` - Remove the last item from an array
 * `getKeys` - Gets the keys of the object 
 * `delete` - Deletes the current file your editing
+* `copy` - Copy's the data from one path to a another
+* `move` - Moves the data to a new path and deletes the original
 
 # Function breakdowns
 These are breakdowns of the functions within the editor and how to use them
@@ -237,3 +239,21 @@ Returns an array with all the keys in
 
 ***
 ## `delete()`
+
+***
+## `copy(path, copyPath)`
+**Parameters**
+* `path` - The object path to the data you want to copy
+* `copyPath` - The object path to the place you wanna put the data
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+***
+## `move(oldPath, newPath)`
+**Parameters**
+* `oldPath` - The object path to the data you want to move
+* `newPath` - The object path to the place you wanna put the data
+
+**Returns**
+* Returns an instance of the `JsonEditor`
