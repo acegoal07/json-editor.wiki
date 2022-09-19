@@ -8,6 +8,8 @@ This page contains a breakdown of the file manipulation tools and how to use the
 * `renameFile` - Renames the specified file to the new provided name
 * `readFile` - Returns the data from the specified file
 * `readAllFiles` - Returnes the data from all the json files in a folder either as a map or array
+* `fileExist` - Returns a boolean whether or not the file exits
+* `folderExist` - Returns a boolean whether or not the folder exits
 
 # Breakdown
 This is a breakdown of the functions
@@ -99,4 +101,30 @@ json.readAllFiles("files");
 
 // Array return example
 json.readAllFiles("files", "Array")
+```
+
+***
+## `fileExist(path)`
+**Parameters**
+* `path` - The path to the file
+
+**Returns**
+* Returns a boolean whether or not the file exits
+
+**Example**
+```js
+json.fileExist("file.json");
+```
+
+***
+## `folderExist(path)`
+**Parameters**
+* `path` - The path to the folder
+
+**Returns**
+* Returns a boolean whether or not the folder exits
+
+**Example**
+```js
+json.folderExist("Archive");
 ```
