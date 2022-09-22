@@ -23,6 +23,7 @@ file.set("example", "data");
 # editFile functions 
 * `save` - Saves the file and any changes
 * `write` - Write the JSON file
+* `writeCopy` - Copy's the data from a file into the file your editing
 * `get` - Get a value in a specific path or the whole json document
 * `empty` - Empty the JSON file content
 * `emptyArray` - Removes all the items from an array
@@ -76,6 +77,24 @@ file.write(
         "Hello": "World!"
     }`
 )
+```
+
+***
+## `writeCopy(path, layout)`
+**Parameters**
+* `path` - The path to the JSON file
+* `layout` - The is used to add a layout out to the data being writen to the file
+
+**Returns**
+* Returns an instance of the `JsonEditor`
+
+**Example**
+```js
+// Copy data and add layout
+file.writeCopy("dataFile.json", true)
+
+// Copy data without layout
+file.writeCopy("dataFile.json")
 ```
 
 ***
