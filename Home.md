@@ -14,6 +14,8 @@ npm i @acegoal07@json-editor
 * `renameFile` - Renames the specified file to the new provided name
 * `readFile` - Returns the data from the specified file
 * `readAllFiles` - Retunes a map filed with all the data from the files
+* `fileExist` - Returns a boolean whether or not the file exits
+* `folderExist` - Returns a boolean whether or not the folder exits
 
 # Example
 ```js
