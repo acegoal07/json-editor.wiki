@@ -1,5 +1,7 @@
 This page contains a breakdown of the file manipulation tools and how to use them
 
+# I have started work on a new package which will contain all these features and more when this package is released all these tools will be deprecated within the the jsonEditor package
+
 # Tools
 * `createFile` - Creates a json file
 * `deleteFile` - Deletes the specified json file
