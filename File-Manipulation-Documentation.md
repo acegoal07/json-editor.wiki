@@ -12,7 +12,7 @@ This page contains a breakdown of the file manipulation tools and how to use the
 * `folderExist` - Returns a boolean whether or not the folder exits
 
 # Important info
-All sync functions function the same as none sync version meaning no additional documentation is needed
+The documentation for the none sync version of functions covers the sync verions as well as they fuction the same
 
 # Breakdown
 This is a breakdown of the functions
