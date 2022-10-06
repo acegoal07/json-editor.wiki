@@ -11,6 +11,9 @@ This page contains a breakdown of the file manipulation tools and how to use the
 * `fileExist` - Returns a boolean whether or not the file exits
 * `folderExist` - Returns a boolean whether or not the folder exits
 
+# Important info
+All sync functions function the same as none sync version meaning no additional documentation is needed
+
 # Breakdown
 This is a breakdown of the functions
 
