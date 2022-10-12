@@ -2,7 +2,7 @@ This is wiki contains a breakdown of the package and how to use each function
 
 # Installation
 ```sh
-npm i @acegoal07@json-editor
+npm i @acegoal07/json-editor
 ```
 
 # Available tools
